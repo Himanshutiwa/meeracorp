@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Mera Coraporation Pvt Ltd</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+   <nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="image/log.png" alt="Logo" width="80" height="55">
+            <span class="ms-2 brand-text">Meera Corp</span>
+        </a>
+
+        <!-- Toggle -->
+        <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+            <ul class="navbar-nav gap-4">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Auth Buttons -->
+        <div class="d-none d-lg-flex auth-buttons">
+            <a href="login.html" class="btn btn-outline-light me-2">Sign In</a>
+            <a href="registration.html" class="btn btn-light text-teal">Sign Up</a>
+        </div>
+
+    </div>
+</nav>
+
+ <!-- Contact Form Section Start  -->
+<section class="contact-section py-5">
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="text-center mb-5">
+            <span class="contact-badge">Contact Us</span>
+            <h2 class="contact-title mt-2">Let’s Start a Conversation</h2>
+            <p class="contact-subtitle">
+                Have a question or project in mind? We’re here to help.
+            </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+
+            <!-- Contact Info -->
+            <div class="col-lg-5">
+                <div class="contact-info h-100">
+                    <h4 class="mb-3">Reach Us</h4>
+                    <p>
+                        Feel free to reach out to us for business inquiries, support,
+                        or collaboration opportunities.
+                    </p>
+
+                    <ul class="contact-list">
+                        <li>
+                            <span>📍</span> Tedi Puliya , Lucknow , Uttar Pradesh , India
+                        </li>
+                        <li>
+                            <span>📧</span> info@meracorporation.com
+                        </li>
+                        <li>
+                            <span>📞</span> +91 98765 43210
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="col-lg-7">
+                <form id="contactForm" class="contact-form h-100">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Name</label>
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+
+                        <div class="col-12 mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-teal w-100 py-2">
+                                Send Message
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Contact Form Section End -->
+<!-- Clients review section start -->
+<section class="clients-section py-5">
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="text-center mb-5 "data-bs-ride="carousel"
+     data-bs-touch="false"
+     data-bs-pause="false">
+            <span class="clients-badge">Client Review</span>
+            <h2 class="clients-title mt-2">What Our Clients Say</h2>
+            <p class="clients-subtitle">Trusted feedback from our happy clients</p>
+        </div>
+
+        <!-- Slider -->
+        <div id="testimonialSlider" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="client-review text-center mx-auto">
+                        <div class="client-avatar">
+                            <img src="image/client.jpg" alt="Client">
+                        </div>
+                        <h5 class="client-name">John Doe</h5>
+
+                        <!-- Stars -->
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+                        <p class="client-feedback">
+                            Shree Mera Corporation delivered outstanding results on time.
+                            Their professionalism and support are truly commendable.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="client-review text-center mx-auto">
+                        <div class="client-avatar">
+                            <img src="image/client5.jpg" alt="Client">
+                        </div>
+                        <h5 class="client-name">Jane Smith</h5>
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+                        <p class="client-feedback">
+                            Excellent experience! The team understood our requirements
+                            perfectly and exceeded expectations.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <div class="client-review text-center mx-auto">
+                        <div class="client-avatar">
+                            <img src="image/client2.avif" alt="Client">
+                        </div>
+                        <h5 class="client-name">Michael Lee</h5>
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+                        <p class="client-feedback">
+                            High-quality work with great communication.
+                            Highly recommended for reliable business solutions.
+                        </p>
+                    </div>
+                </div>
+                 
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialSlider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialSlider" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Clients review section end -->
+<!-- footer section start -->
+<footer class="footer-section">
+    <div class="container">
+        <div class="row g-4 align-items-start">
+
+            <!-- Logo + Brand -->
+            <div class="col-lg-4 col-md-6">
+                <div class="footer-brand d-flex align-items-start gap-3">
+                    <img src="image/log.png" alt="Logo" class="footer-logo">
+                    <div>
+                        <h4>Shree Meera Corporation Pvt Ltd</h4>
+                        <p>
+                            Reliable business, IT, and compliance solutions
+                            to help companies grow with confidence.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+          
+            
+
+            <!-- Links -->
+            <div class="col-lg-2 col-md-6">
+                <h5 class="footer-title">Quick Links</h5>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="col-lg-2 col-md-6">
+                <h5 class="footer-title">Services</h5>
+                <ul class="footer-links">
+                    <li><a href="service.html">Company Registration</a></li>
+                    <li><a href="service.html">GST Registration</a></li>
+                    <li><a href="service.html">ROC Filing</a></li>
+                </ul>
+            </div>
+              <!-- Contact Info (Side by Side with Logo) -->
+             <div class="col-lg-4 col-md-6">
+                <h5 class="footer-title">Contact Info</h5>
+                <ul class="footer-contact">
+                    <li>📍 Ahmedabad, Gujarat, India</li>
+                    <li>📧 info@meracorporation.com</li>
+                    <li>📞 +91 98765 43210</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom mt-4">
+            <p>© 2026 Shree Mera Corporation Pvt Ltd. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+
+<!-- footer section end -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+        <script src="js/script.js"></script>
+</body>
+
+</html>
